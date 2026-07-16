@@ -1,0 +1,135 @@
+/* Google Fonts se clean font import kiya hai */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container Card */
+.main-div {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Heading/Title styling (Agar aap HTML mein <h2> add karein) */
+.main-div h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Input Field */
+#shoppingItem {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+
+#shoppingItem:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.2);
+}
+
+/* Buttons Container */
+.main-div div {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Common Button Styles */
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Add Button */
+#addBtn {
+    background-color: #2ecc71;
+    color: white;
+}
+
+#addBtn:hover {
+    background-color: #27ae60;
+    transform: translateY(-1px);
+}
+
+#addBtn:active {
+    transform: translateY(1px);
+}
+
+/* Delete Button */
+#removeBtn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#removeBtn:hover {
+    background-color: #c0392b;
+    transform: translateY(-1px);
+}
+
+#removeBtn:active {
+    transform: translateY(1px);
+}
+
+/* Shopping List Container */
+#Shopping-List {
+    text-align: left;
+    max-height: 250px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+/* Shopping List Items (<p> tags inside the list) */
+#Shopping-List p {
+    background-color: #f8f9fa;
+    padding: 10px 15px;
+    border-left: 4px solid #4a90e2;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    color: #444;
+    font-size: 15px;
+    word-wrap: break-word;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Smooth Fade-in animation for new items */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
